@@ -11,5 +11,5 @@ Si te interesa saber más sobre el bot como el contenido de las actualizaciones,
 ## tabla de contenidos
 
 * [inicio](./home)
-* [notación](./es:notation)
-* [comandos](./es:commands)
+* [notación](./notation)
+* [comandos](./commands)
